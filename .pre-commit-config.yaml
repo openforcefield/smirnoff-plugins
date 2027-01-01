@@ -22,7 +22,11 @@ repos:
   hooks:
   - id: pyproject-fmt
 - repo: https://github.com/tombi-toml/tombi-pre-commit
+<<<<<<< HEAD
   rev: v1.5.0
+=======
+  rev: v1.12.12
+>>>>>>> ea7842b (Update)
   hooks:
     - id: tombi-format
       args: ["--offline"]
